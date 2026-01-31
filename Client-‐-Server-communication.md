@@ -17,5 +17,5 @@ The encryption and usernaam/password is not maintained within the xymon software
 
 The [XymonPSClient](https://github.com/xymon-monitoring/xymon-wiki/wiki/Windows-PowerShell-Client) jas built-in support for this.
 
-For Unix (tested on AIX & Linux), wget and curl drop-in replacements for the xymon binary are available [here](https://github.com/StefCoene/xymon/).
+For Unix (tested on AIX & Linux), wget and curl drop-in replacement scrtips for the xymon binary are available [here](https://github.com/StefCoene/xymon/).
 It's on the roadmap to include these scripts in the original release.
