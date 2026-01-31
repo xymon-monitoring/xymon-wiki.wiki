@@ -1,5 +1,7 @@
 # Welcome to the xymon-wiki
 
+## [History](https://github.com/xymon-monitoring/xymon-wiki/wiki/History-of-Xymon)
+
 ## Clients
 
 ### Windows PowerShell Client
