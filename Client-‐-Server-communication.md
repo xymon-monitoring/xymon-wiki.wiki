@@ -11,7 +11,7 @@ Alternatively the script xymoncgimsg.cgi can be used on a webserver like apache 
 The benefit is that the webserver can be configured with a ssl certificate so the communication is done via the https protocol.
 Protection with username and password is also possible.
 
-The encryption and usernaam/password is not maintained within the xymon software but is the responsibility of the website hosting the xymoncgimsg.cgi script.
+The encryption and usernaam/password is not maintained within the xymon software but is the responsibility of the webserver hosting the xymoncgimsg.cgi script.
 
 ## Client support
 
