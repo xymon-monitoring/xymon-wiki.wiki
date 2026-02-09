@@ -28,7 +28,7 @@ What is known to work:
 * Debian ships an initial compatibility patch here: https://salsa.debian.org/debian/xymon/-/blob/master/debian/patches/101_rrdtool1.9.patch
 
 What is upstream now:
-* - The updated fix merged via https://github.com/xymon-monitoring/xymon/pull/57  includes a build-time switch (based on pkg-config) to support both RRDtool 1.9.0 and older versions.
+* The updated fix merged via https://github.com/xymon-monitoring/xymon/pull/57  includes a build-time switch (based on pkg-config) to support both RRDtool 1.9.0 and older versions.
 
 Note:
 * This version-based switch is a tactical solution and should later be replaced by a cleaner build system approach (see build system work / #35).
