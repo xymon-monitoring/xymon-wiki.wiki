@@ -33,6 +33,9 @@ What is upstream now:
 Note:
 * This version-based switch is a tactical solution and should later be replaced by a cleaner build system approach (see build system work / #35).
 
+## Howto's
+* [How to Compile Xymon](https://github.com/xymon-monitoring/xymon-wiki/wiki/How-to-compile-Xymon)
+
 ## [History](https://github.com/xymon-monitoring/xymon-wiki/wiki/History-of-Xymon)
 
 ## Clients
